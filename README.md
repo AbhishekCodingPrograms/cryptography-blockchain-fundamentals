@@ -26,6 +26,23 @@ On Windows, use `py` instead of `python` if needed.
 
 The menu repeats after every action. Errors are explained without terminating the application.
 
+## Output screenshots
+
+Captured from runs of `python main.py`. Repeated menu displays are omitted after
+the first display for readability.
+
+### SHA-256 hashing
+
+![Console output showing the SHA-256 hash of abc](screenshots/sha256-hashing.png)
+
+### Ed25519 signing and verification
+
+![Console output showing key generation, signing, and valid and invalid verification results](screenshots/ed25519-signing-verification.png)
+
+### Vehicle registration
+
+![Console output showing registration, lookup, duplicate rejection, and a missing plate](screenshots/vehicle-registration.png)
+
 ## Example walkthrough
 
 ### Hashing
